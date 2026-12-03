@@ -1,0 +1,14 @@
+[
+  {
+    "id": "weight_00",
+    "path": "predictive_models/ddlp/checkpoints/diffuse-ddlp-obj3d128/obj3d128_ddlp.pth",
+    "bytes": 36344037,
+    "sha256": "4f5b416c44d6288e03656e899a00ae0370cfab8f0aa7d16a8cb794057066283d"
+  },
+  {
+    "id": "weight_04",
+    "path": "predictive_models/G-SWM/pretrained/obj3d.pth",
+    "bytes": 106239080,
+    "sha256": "83a14770985c11dd4c857eeaaf8981eac504b3b654fdec4cde06372b998ff716"
+  }
+]

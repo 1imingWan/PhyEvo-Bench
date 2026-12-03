@@ -1,0 +1,14 @@
+[
+  {
+    "directory": "predictive_models/ddlp",
+    "repository": "https://github.com/taldatech/ddlp",
+    "revision": "5686275800ee58d9832714af5ed8363c4fb606bc",
+    "license_note": "MIT"
+  },
+  {
+    "directory": "predictive_models/G-SWM",
+    "repository": "https://github.com/zhixuan-lin/G-SWM",
+    "revision": "1423553c30e4340cbe2278639316941cfd16acb6",
+    "license_note": "GPL-3.0; see included LICENSE"
+  }
+]

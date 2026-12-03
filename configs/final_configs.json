@@ -1,0 +1,68 @@
+{
+  "configurations": [
+    {
+      "task": "SP",
+      "model": "DDLP",
+      "model_id": "ddlp",
+      "config_id": "e050_q025_p075_v4_n2",
+      "mode": "feedback",
+      "parameters": {
+        "eta": 0.5,
+        "q": 0.25,
+        "presence": 0.75,
+        "mass": 4.0,
+        "min_history": 2,
+        "alpha": 1.0
+      },
+      "diagnostic_only": false
+    },
+    {
+      "task": "SP",
+      "model": "G-SWM",
+      "model_id": "gswm",
+      "config_id": "gswm_feedback_e1_a2_4ac78e6f8c37",
+      "mode": "feedback",
+      "parameters": {
+        "eta": 1.0,
+        "alpha": 2.0,
+        "q": 0.75,
+        "presence": 0.5,
+        "mass": 4.0,
+        "min_history": 3
+      },
+      "diagnostic_only": false
+    },
+    {
+      "task": "IE",
+      "model": "DDLP",
+      "model_id": "ddlp",
+      "config_id": "e100_q050_p050_v4_n3",
+      "mode": "feedback",
+      "parameters": {
+        "eta": 1.0,
+        "q": 0.5,
+        "presence": 0.5,
+        "mass": 4.0,
+        "min_history": 3,
+        "alpha": 1.0
+      },
+      "diagnostic_only": false
+    },
+    {
+      "task": "IE",
+      "model": "G-SWM",
+      "model_id": "gswm",
+      "config_id": "e100_q050_p050_v4_n2",
+      "mode": "feedback",
+      "parameters": {
+        "eta": 1.0,
+        "q": 0.5,
+        "presence": 0.5,
+        "mass": 4.0,
+        "min_history": 2,
+        "alpha": 1.0
+      },
+      "diagnostic_only": false
+    }
+  ]
+}

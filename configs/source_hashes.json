@@ -1,0 +1,52 @@
+[
+  {
+    "path": "predictive_models/G-SWM/src/config.py",
+    "distribution": "included",
+    "release_sha256": "86563929cda6687e3eabf6c464520b5d31f836a6622b10d8972d4119ed1069fb"
+  },
+  {
+    "path": "predictive_models/G-SWM/src/model/__init__.py",
+    "distribution": "included",
+    "release_sha256": "b9d5cc34cc77b9569002cac7983454b86aae9361c928cc6a90458a6dfc74df98"
+  },
+  {
+    "path": "predictive_models/G-SWM/src/model/gswm/arch.py",
+    "distribution": "included",
+    "release_sha256": "42fbb499efd25a1a547998d08f511e41d640a53e05e35090dad01d22bf280f1f"
+  },
+  {
+    "path": "predictive_models/G-SWM/src/model/gswm/bg.py",
+    "distribution": "included",
+    "release_sha256": "67c1885fd9286fdc1abfadf889eafcc653db9caef4d37f6c91b8480557858bfa"
+  },
+  {
+    "path": "predictive_models/G-SWM/src/model/gswm/fg.py",
+    "distribution": "included",
+    "release_sha256": "a53994cb95dc546a27774ea0c059188f95d5fd8ca65a1be65c73ea1c1e1e1710"
+  },
+  {
+    "path": "predictive_models/G-SWM/src/model/gswm/fg_deter.py",
+    "distribution": "included",
+    "release_sha256": "6efdd0d78ab86a6a0c41f2453ff724d5fdae6c0bee894ccc163b76d072088b30"
+  },
+  {
+    "path": "predictive_models/G-SWM/src/model/gswm/gswm.py",
+    "distribution": "included",
+    "release_sha256": "e3d27a92c9b2b592ba815ac643cd01380344bcdd164608f298a4e9407a4e6808"
+  },
+  {
+    "path": "predictive_models/G-SWM/src/model/gswm/module.py",
+    "distribution": "included",
+    "release_sha256": "d0daee89805c5a8a7dc8a442acf0fec93b91d6e966a7a5c6cbb27b2445162a7f"
+  },
+  {
+    "path": "predictive_models/G-SWM/src/utils.py",
+    "distribution": "included",
+    "release_sha256": "692e51e4436a3525447a73e820bbacb8b39f6dbf7f915ca98648c3d3f9ca6976"
+  },
+  {
+    "path": "predictive_models/G-SWM/src/configs/obj3d.yaml",
+    "distribution": "included",
+    "release_sha256": "397714d083c0cb0b0b33d2161f4fdfce078aca79a40c885e0fb581d5fbc34f1a"
+  }
+]

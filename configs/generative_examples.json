@@ -1,0 +1,60 @@
+{
+  "repo_id": "limingwan/PhyEvo-Bench",
+  "revision": "b3ebdf5f99c962d468a1fc046b8bc326fd120166",
+  "cases": {
+    "ie_examples": {
+      "file": "hsr_examples/ie_examples.tar.gz",
+      "bytes": 354984472,
+      "sha256": "3c89f168a35a36cfb3c09efca69926955bf7a9dc25410968d0c096fcafcb7468",
+      "first_step_sha256": "842cb7a83211448c8c077ae250fc3eb30166bba869904a2628d1876d2508815b",
+      "settings": {
+        "height": 544,
+        "width": 960,
+        "num_frames": 73,
+        "num_inference_steps": 30,
+        "guidance_scale": 6.0,
+        "shift": 8.0,
+        "fps": 24,
+        "seed": 100,
+        "offload": true,
+        "prompt_enhancement": false,
+        "case": "ie_examples",
+        "model": "SkyReels-V2-T2V-14B-540P",
+        "prompt": "A steel ball rolls on a desk toward a bouncy ball and directly collides with it. Record with a fixed side-view camera.",
+        "hsr_steps": 24,
+        "expected_final_latent_sha256": "7234cba3eb1e60b958cc8345fd6ed22850321ba4aecad3a140414fe9c0c0b51c",
+        "workflow": "Cached frozen-model predictions; recompute HSR and native sampling; decode with the original VAE.",
+        "expected_decoded_frames_sha256": "73b432ec57154d3d61fa9648c4b8e9496f74cdbc1362949c89c278f538d57916",
+        "trace_format_version": 2,
+        "historical_range_precomputed": true
+      }
+    },
+    "sp_examples": {
+      "file": "hsr_examples/sp_examples.tar.gz",
+      "bytes": 372249921,
+      "sha256": "51bbcf8e4e4bbd5466502aae0de67cc24c45c2406cc25b8665ae4cc3682b7f75",
+      "first_step_sha256": "30f5ae19b150335a383a9964c2cd4044486d2b1687868deb1b3ca4c06816ab49",
+      "settings": {
+        "height": 544,
+        "width": 960,
+        "num_frames": 73,
+        "num_inference_steps": 30,
+        "guidance_scale": 6.0,
+        "shift": 8.0,
+        "fps": 24,
+        "seed": 100,
+        "offload": true,
+        "prompt_enhancement": false,
+        "case": "sp_examples",
+        "model": "SkyReels-V2-T2V-14B-540P",
+        "prompt": "A blue plastic ball bounces across an asphalt road, passes behind a large trash bin and is hidden from view, then emerges from the other side of the bin. Record with a fixed side-view camera.",
+        "hsr_steps": 24,
+        "expected_final_latent_sha256": "39d603a65605c38f3b0ceada151632c907db6585757eaee8250a69777b78052c",
+        "expected_decoded_frames_sha256": "81f62178a0f581798b5dca1741e1602470290a9d1981d16ba0141bd172eec99a",
+        "workflow": "Cached frozen-model predictions; recompute HSR and native sampling; decode with the original VAE.",
+        "trace_format_version": 2,
+        "historical_range_precomputed": true
+      }
+    }
+  }
+}
